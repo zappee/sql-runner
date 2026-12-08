@@ -1,4 +1,4 @@
-## 🐧 SQL-Runner
+## 🐧 SQL Runner
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/zappee/sql-runner?style=flat)
 ![GitHub top language](https://img.shields.io/github/languages/top/zappee/sql-runner)
@@ -6,6 +6,8 @@
 ![GitHub Release](https://img.shields.io/github/v/release/zappee/sql-runner)
 
 #### ⭐⭐ Like this project? Support my work by giving it a star on [GitHub](https://github.com/zappee/sql-runner/) ⭐⭐
+
+**👉 Check out the [SQL Runner](https://zappee.github.io/opensource/software/sql-runner) project website 👈**
 
 <a href="https://www.buymeacoffee.com/zappee" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
